@@ -42,7 +42,7 @@ samuel = {
 ## 🔭 En lo que ando ahora
 
 - 🏦 **Fabric a fondo:** construyendo un lakehouse con modelo estrella y arquitectura medallion que centraliza los datos del banco.
-- 🧪 **Modelo de incumplimiento:** comparando regresión logística y árboles (AUC y KS) para predecir mora en préstamos.
+- ⚡ **Datos en tiempo real:** construyendo una API que replica la lógica de negocio directo sobre la fuente.
 - 🤖 **Agentes y MCP:** ya le conecté Claude a Fabric, a Power BI y a mi propia app para hablar con los datos en lenguaje natural.
 - 🎓 **Máster en IA:** aprendizaje automático, redes neuronales, NLP, visión artificial e IA generativa.
 - 🧑‍🏫 **Clases de SQL:** grupos pequeños y sin tecnicismos.
